@@ -1,4 +1,4 @@
 def greet():
-    print("Hello from main branch - updated")
+    print("Hello from main branch")
 
 greet()
